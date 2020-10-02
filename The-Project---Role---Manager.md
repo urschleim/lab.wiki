@@ -7,7 +7,7 @@ The describes the anti-pattern manager.
 * Is part of all discussions.
 * Has no or limited technical knowledge.
 * Does not contribute to the code base.
-* Has the strategy to keep in the play.
+* Has the strategy to keep in the game.
 
 ## Self 
 * Can generalize from banalities to real techical solutions.
