@@ -23,6 +23,7 @@ This structure can be circumvented by an architectural modification of the Phong
             .setBumpMap(bumpMap);
     ...
 ```
+This is clearly the recommended way:  If you design an interface, prefer the fluid API convention to allow your code's users a simple and elegant option of initialising objects.
 
 One solution is based on an additional, but reusable, interface Init<O>.  This can be used to form an inline lambda expression that initialises end returns the result object.
 
