@@ -16,14 +16,16 @@ An example source snippet looks like:
 One solution is based on an additional, but reusable, interface Init<O>.  This can be used to form an inline lambda expression that initialises end returns the result object.
 
 ```
+    // A functional interface supporting inline object creation and initialisation.
     private interface Init<O> {
         public O init(O chars);
     }
 
-...
+    ...
         ((Init<PhongMaterial>)(c) -> {
             c.setDiffuseColor(Color.GREEN);
             c.setSpecularColor(Color.WHITESMOKE);
             return c;
         }).init( new PhongMaterial() );
+    ...
 ```
