@@ -13,6 +13,17 @@ An example source snippet looks like:
     ...
 ```
 
+This structure can be circumvented by an architectural modification of the PhongMaterial interface.  If all operations are formulated as fluid operations, the resulting code directly reaches the declared goal:
+
+```
+    ...
+    var sphereMaterial = new PhongMaterial()
+            .setDiffuseColor(Color.BISQUE)
+            .setSpecularColor(Color.LIGHTBLUE)
+            .setBumpMap(bumpMap);
+    ...
+```
+
 One solution is based on an additional, but reusable, interface Init<O>.  This can be used to form an inline lambda expression that initialises end returns the result object.
 
 ```
