@@ -12,3 +12,18 @@ An example source snippet looks like:
     sphereMaterial.setBumpMap(bumpMap);
     ...
 ```
+
+A solution is
+
+```
+    private interface Init<O> {
+        public O init(O chars);
+    }
+
+...
+        ((Init<PhongMaterial>)(c) -> {
+            c.setDiffuseColor(Color.GREEN);
+            c.setSpecularColor(Color.WHITESMOKE);
+            return c;
+        }).init( new PhongMaterial() );
+```
