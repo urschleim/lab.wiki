@@ -1,4 +1,4 @@
-Documentation is a key part of a large scale project.  Documentatioin can be structured into The following areas:
+Documentation is a key part of a large scale project.  Documentation can be structured into The following areas:
 
 * Architectural documentation of the system.
 * User documentation
