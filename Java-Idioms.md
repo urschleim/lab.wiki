@@ -1,4 +1,4 @@
-# Inline instance creation
+# Inline instance creation ([Sample Code](https://github.com/michab66/lab/blob/master/src/main/java/de/michab/lab/FunctionalAnonymousInit.java))
 
 The goal is to construct an object in the source code without polluting the current scope with additional temporary variables.
 
