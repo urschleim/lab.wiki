@@ -1,5 +1,6 @@
-```
+Manage `std::unique_ptr` in `std::array`.
 
+```
 #include <iostream>
 #include <utility>
 #include <vector>
