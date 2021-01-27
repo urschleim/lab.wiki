@@ -1,0 +1,70 @@
+```
+
+#include <iostream>
+#include <utility>
+#include <vector>
+#include <array>
+#include <string>
+#include <memory>
+
+using std::string;
+using std::cout;
+using std::endl;
+using std::array;
+using std::unique_ptr;
+using std::make_unique;
+
+class Simple
+{
+private:
+    string name_;
+
+public:
+    Simple(string name) : name_(name) {
+        cout << "Made: " << name_ << endl;
+    }
+
+    void say() {
+        cout << "Saying: " << name_ << endl;
+    }
+
+    ~Simple() {
+        cout << "Freed: " << name_ << endl;
+    }
+};
+
+int main( int argc, char* argv[] )
+{
+    array <unique_ptr<Simple>, 2> a;
+    {
+        if ( a[0] == nullptr )
+            cout << "Slot empty" << endl;
+
+        a[0] = nullptr;
+        a[0] = std::move(make_unique<Simple>("allocated_wimple"));
+        if (a[0] != nullptr)
+            cout << "Slot not empty" << endl;
+        a[0]->say();
+        a[0] = nullptr;
+
+        if (a[0] == nullptr)
+            cout << "Slot empty" << endl;
+    }
+
+    {
+        if (a[0] == nullptr)
+            cout << "Slot empty" << endl;
+
+        a[0] = nullptr;
+        a[0] = std::move(make_unique<Simple>("allocated_wimple2"));
+        a[0]->say();
+        a[0] = nullptr;
+
+        if (a[0] == nullptr)
+            cout << "Slot empty" << endl;
+    }
+
+    return 0;
+}
+
+```
