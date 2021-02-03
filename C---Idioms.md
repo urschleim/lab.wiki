@@ -69,3 +69,8 @@ int main( int argc, char* argv[] )
 }
 
 ```
+
+# Implementing pimple
+
+See https://stackoverflow.com/questions/9954518/stdunique-ptr-with-an-incomplete-type-wont-compile 
+Important point is the destructor in the host class.  This must not be implemented inline.
