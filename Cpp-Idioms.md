@@ -74,3 +74,19 @@ int main( int argc, char* argv[] )
 
 See https://stackoverflow.com/questions/9954518/stdunique-ptr-with-an-incomplete-type-wont-compile 
 Important point is the destructor in the host class.  This must not be implemented inline.
+
+# Getting the keys from a hash table
+
+```
+template<typename K, typename V>
+auto getKeys(const std::unordered_map<K, V>& map) -> std::unordered_set<K>
+{
+    std::unordered_set<K> result;
+
+    for (const auto& k : map) {
+        result.insert(k.first);
+    }
+
+    return result;
+}
+```
