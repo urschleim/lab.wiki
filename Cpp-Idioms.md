@@ -90,3 +90,14 @@ auto getKeys(const std::unordered_map<K, V>& map) -> std::unordered_set<K>
     return result;
 }
 ```
+
+# Allow that a type is used as a hash_table key
+```
+    template<> struct std::less<TheType>
+    {
+        bool operator() (const TheType& lhs, const TheType& rhs) const
+        {
+            return lhs.value() < rhs.value();
+        }
+    };
+```
