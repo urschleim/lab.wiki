@@ -10,5 +10,9 @@
     * Commit
     * Push
     * Pull
-
 * Eclipse installation.
+  * Set up project.
+  * Add source files.
+  * Test simple hello world.
+  * First steps on debugging.
+
