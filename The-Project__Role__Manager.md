@@ -10,7 +10,7 @@ The describes the anti-pattern manager.
 * Has the strategy to keep in the game.
 
 ## Self 
-* Can generalize from banalities to real techical solutions.
+* Can generalize from banalities to real technical solutions.
 * Takes part in all meetings, reflecting his opinions.
 *
 
