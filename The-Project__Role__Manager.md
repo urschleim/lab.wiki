@@ -1,4 +1,4 @@
-The describes the anti-pattern manager.
+This describes the anti-pattern manager.
 
 # First Level Manager
 
