@@ -103,3 +103,7 @@ auto getKeys(const std::unordered_map<K, V>& map) -> std::unordered_set<K>
         }
     };
 ```
+
+# Pass value between threads
+
+See https://cpppatterns.com/patterns/pass-values-between-threads.html
