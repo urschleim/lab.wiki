@@ -113,4 +113,47 @@ See https://cpppatterns.com/patterns/pass-values-between-threads.html
 See https://www.fluentcpp.com/2018/05/18/make-sfinae-pretty-2-hidden-beauty-sfinae/
 Chaining: https://stackoverflow.com/questions/45502322/default-template-specialization-with-multiple-conditions/45571010
 
+# Lambda capture
+
+```
+#include <vector>
+#include <thread>
+#include <future>
+#include <numeric>
+#include <iostream>
+#include <chrono>
+
+void donaldian(
+    std::promise<int> accumulate_promise)
+{
+    std::this_thread::sleep_for(std::chrono::seconds(10));
+    accumulate_promise.set_value(313);  // Notify future
+}
+
+// Effective Modern C++, Myers, Item 32
+// https://stackoverflow.com/questions/41325897/how-to-pass-stdpromise-into-a-thread-by-stdmove-or-by-stdshared-ptr
+
+#define THREAD 0
+
+int main()
+{
+    std::promise<int> donaldian_promise;
+    std::future<int> accumulate_future = donaldian_promise.get_future();
+#if THREAD
+    std::thread work_thread(donaldian,
+        std::move(donaldian_promise));
+#else
+    donaldian(std::move(donaldian_promise));
+#endif
+
+    std::cout << "result=" << accumulate_future.get() << '\n';
+
+#if THREAD
+    work_thread.join();  // wait for thread completion
+#endif
+
+    return 0;
+}
+```
+
 
