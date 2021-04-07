@@ -107,3 +107,10 @@ auto getKeys(const std::unordered_map<K, V>& map) -> std::unordered_set<K>
 # Pass value between threads
 
 See https://cpppatterns.com/patterns/pass-values-between-threads.html
+
+# enable_if
+
+See https://www.fluentcpp.com/2018/05/18/make-sfinae-pretty-2-hidden-beauty-sfinae/
+Chaining: https://stackoverflow.com/questions/45502322/default-template-specialization-with-multiple-conditions/45571010
+
+
