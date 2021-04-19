@@ -42,7 +42,7 @@ One solution is based on an additional, but reusable, interface Init<O>.  This c
     ...
 ```
 
-While we were able to reach the goal we defined, the solution is much from elegant. If we compare the original source code and the solution's source code, the latter is much less readable.  So this pattern makes senso only for very complex cases of object creation and initialisation, and in this situation it seems the better approach to move this code enirely into a private support operation.
+While we were able to reach the goal we defined, the solution is far from elegant. If we compare the original source code and the solution's source code, the latter is much less readable.  So this pattern makes senso only for very complex cases of object creation and initialisation, and in this situation it seems the better approach to move this code enirely into a private support operation.
 
 So this is a bummer.
 
