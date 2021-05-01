@@ -158,4 +158,42 @@ int main()
 }
 ```
 
+# recursive vs iterative template expansion
+
+```
+template<typename R, size_t I = 0, typename Func, typename ...Ts>
+typename std::enable_if<I == sizeof...(Ts), std::array<R, sizeof...(Ts)>>::type
+map_tuple(std::tuple<Ts...>&, Func) {
+    std::array<R, sizeof...(Ts)> result;
+    return result;
+}
+
+template<typename R, size_t I = 0, typename Func, typename ...Ts>
+typename std::enable_if<I != sizeof...(Ts), std::array<R, sizeof...(Ts)>>::type
+map_tuple(std::tuple<Ts...>& tpl, Func func) {
+    std::array<R, sizeof...(Ts)> result =
+        map_tuple<R, I + 1>(tpl, func);
+    result[I] =
+        func(std::get<I>(tpl));
+    return result;
+}
+
+template<typename R, typename T, typename Func, int ... I>
+auto map_tuple_2_(T& tpl, Func func, std::integer_sequence<int, I...> ) {
+    std::array<R, sizeof ... (I)> result{
+        func(std::get<I>(tpl)) ... 
+    };
+
+    return result;
+}
+
+template<typename R, typename T, typename Func>
+auto map_tuple_2(T& tpl, Func func) {
+    constexpr auto integer_sequence = 
+        std::make_integer_sequence<int, std::tuple_size_v<T>>{};
+
+    return map_tuple_2_<R>( tpl, func, integer_sequence );
+}
+```
+ 
 
