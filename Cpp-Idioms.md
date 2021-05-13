@@ -196,13 +196,27 @@ auto map_tuple_2(T& tpl, Func func) {
 }
 ```
 
-# `std::array` initilalisation with size deduction for C++11
+# `std::array` initialisation with size deduction
+
+The operation below can be used for C++ versions prior to C++17, that is, C++14 (and maybe C++11) to initialise an array.
 
 ```
 template <typename T, typename ... E>
             constexpr auto make_array(T t, E ... e) -> auto {
                 return std::array<T, 1 + sizeof...(E)>{ t, e ... };
             }
-```
- 
 
+constexpr auto magic_integers = make_array(
+    313,
+    121,
+    1103 );
+```
+
+Beginning with C++17 `std::array`s can be initialized out of the box:
+
+```
+inline constexpr std::array magic_integers {
+    313,
+    121,
+    1103 };
+```
