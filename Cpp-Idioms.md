@@ -195,5 +195,14 @@ auto map_tuple_2(T& tpl, Func func) {
     return map_tuple_2_<R>( tpl, func, integer_sequence );
 }
 ```
+
+# `std::array` initilalisation with size deduction for C++11
+
+```
+template <typename T, typename ... E>
+            constexpr auto make_array(T t, E ... e) -> auto {
+                return std::array<T, 1 + sizeof...(E)>{ t, e ... };
+            }
+```
  
 
