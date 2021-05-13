@@ -198,7 +198,7 @@ auto map_tuple_2(T& tpl, Func func) {
 
 # `std::array` initialisation with size deduction
 
-The operation below can be used for C++ versions prior to C++17, that is, C++14 (and maybe C++11) to initialise an array.
+The operation below can be used for C++ versions prior to C++17, that is, C++14 (but not C++11) to initialise an array.
 
 ```
 template <typename T, typename ... E>
