@@ -198,13 +198,16 @@ auto map_tuple_2(T& tpl, Func func) {
 
 # `std::array` initialisation with size deduction
 
-The operation below can be used for C++ versions prior to C++17, that is, C++14 (and C++11) to initialise an array.
+The operation below can be used for C++ versions prior to C++17, that is, C++14 (and C++11) to initialise an array.  The implementation uses Lisp-style parameters, the first parameter is used for the list type detection and is included then with the remaining parameters in the initialisation list. 
 
 ```
+/**
+ * Create an initialised array from the passed arguments.
+ */
 template <typename T, typename ... E>
-            constexpr auto make_array(T t, E ... e) -> std::array<T, 1 + sizeof...(E)> {
-                return std::array<T, 1 + sizeof...(E)>{ t, e ... };
-            }
+constexpr auto make_array(T car, E ... cdr) -> std::array<T, 1 + sizeof...(E)> {
+    return std::array<T, 1 + sizeof...(E)>{ car, cdr ... };
+}
 
 constexpr auto magic_integers = make_array(
     313,
