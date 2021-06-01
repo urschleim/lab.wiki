@@ -225,8 +225,7 @@ constexpr auto magic_integers = make_array(
     1103 );
 ```
 
-Beginning with C++17 `std::array`s can be initialized out of the box:
-
+Beginning with C++17 `std::array`s can be initialized as shown below.
 ```
 inline constexpr std::array magic_integers {
     313,
