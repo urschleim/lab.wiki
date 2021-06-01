@@ -206,7 +206,9 @@ auto map_tuple_2(T& tpl, Func func) {
 
 # `std::array` initialisation with size deduction
 
-The operation below can be used for C++ versions prior to C++17, that is, C++14 (and C++11) to initialise an array.  The implementation uses Lisp-style parameters, the first parameter is used for the list type detection and is included then with the remaining parameters in the initialisation list. 
+The operation below can be used to initialise an array from a parameter pack.  This also works for C++ versions prior to C++17, that is, C++14 (and C++11).  
+
+The implementation uses Lisp-style parameters, the first parameter is used for the list type detection and is included then with the remaining parameters in the initialisation list. 
 
 ```
 /**
