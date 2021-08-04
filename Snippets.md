@@ -15,3 +15,6 @@ Sinha provides some best practices for increasing modularity in legacy Java appl
 It's also important to focus on what's already implemented over the features that you plan to implement. This is one way to help protect against feature creep. "Initial decisions should be based on the code that's sticking around, and there should be a lot of code sticking around," says Sinha.
 
 Avoid building new features that are based on what you think the codebase will be when version 2 comes around. If your current architecture includes too much tightly knotted spaghetti code, Sinha suggests creating a simplified model of the current feature set, but the simplified model is of "the features you have now, not the features you think you want or the features the business folks might want.
+
+## Brag
+Multi mission man.  Based on broad and deep knowledge on technology I push product development and product architecture to new heights, regularly starting with existing releases.  Putting a process in place that is efficient, practical but meets the needs and finally forming a great team.  Product development is not my job, it’s my dedication.  Simplicity is not a nice word, it’s the base principle.  No bragging but doing.  Philosophy is important.  Hear, understand, discuss, value, draw your conclusions.  Follow these.
