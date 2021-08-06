@@ -26,13 +26,16 @@ git config --global http.proxy localhost:3128
 
 ### Deleting commits
 Use if you committed by accident and want to roll back the last commits on a branch.
+
 The failsafe way is:
-Switch to the branch that holds the bad commits.  Remember the name of the branch.
-Identify the last commit that is valid.
-On that commit create a new branch, with a temporary name, e.g. b_foo.
-Delete the branch that holds the bad commits ...
-... and rename the branch with the temporary name to the name of the original branch (we just deleted).
+
+* Switch to the branch that holds the bad commits.  Remember the name of the branch.
+* Identify the last commit that is valid.
+* On that commit create a new branch, with a temporary name, e.g. b_foo.
+* Delete the branch that holds the bad commits ...
+* ... and rename the branch with the temporary name to the name of the original branch (we just deleted).
 Actually, I tried millions of alternative ways to solve this simple task, not a single one of the others worked.
+
 Alternative is:
 List revisions on a branch:
 git log --oneline --graph
