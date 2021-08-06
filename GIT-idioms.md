@@ -1,4 +1,3 @@
-# GIT for the stupid
 
 This is a collection of GIT stuff that is needed over and over again.  Git and me are no friends, I invested a lot of time, but Git gives nothing back.
 
