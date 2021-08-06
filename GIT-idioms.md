@@ -4,7 +4,7 @@ This is a collection of GIT stuff that is needed over and over again.  Git and m
 
 ## Before
 
-I use [Tortoise Git](https://www.google.com/url?q=https%3A%2F%2Ftortoisegit.org%2F&sa=D&sntz=1&usg=AFQjCNEuIdZAZUx6PV7_eV0D1nntXs_8Tw) on Windows combined with the console, on all other platforms only the console.  On Windows make sure that the git.exe you use on the console is the same as the git.exe used by Tortoise. Bad things happen otherwise.
+I use [Tortoise Git](https://tortoisegit.org/) on Windows combined with the console, on all other platforms only the console.  On Windows make sure that the git.exe you use on the console is the same as the git.exe used by Tortoise. Bad things happen otherwise.
 
 # Simple things
 
