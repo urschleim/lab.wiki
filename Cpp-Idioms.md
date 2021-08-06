@@ -99,6 +99,25 @@ auto getKeys(const std::unordered_map<K, V>& map) -> std::unordered_set<K>
 
     return result;
 }
+
+    template<typename TK, typename TV>
+    std::vector<TK> extract_keys(std::map<TK, TV> const& input_map) {
+        std::vector<TK> retval;
+        for (auto const& element : input_map) {
+            retval.push_back(element.first);
+        }
+        return retval;
+    }
+
+    template<typename TK, typename TV>
+    std::vector<TV> extract_values(std::map<TK, TV> const& input_map) {
+        std::vector<TV> retval;
+        for (auto const& element : input_map) {
+            retval.push_back(element.second);
+        }
+        return retval;
+    }
+
 ```
 
 # Allow that a type is used as a hash_table key
