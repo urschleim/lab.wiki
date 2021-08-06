@@ -16,13 +16,15 @@ Lists all branches, including the remote ones.
 Recommended is to do that using Tortoise.  The above command needs some optimisation, telling a story of a detached branch.
 
 ### Configure a proxy
-Get current setting
+#### Get current setting
 git config --global
-Set a proxy
+#### Set a proxy
 git config --global http.proxy localhost:3128
-Revert locally
-git reset --hard
-Deleting commits
+
+### Revert locally
+`git reset --hard`
+
+### Deleting commits
 Use if you committed by accident and want to roll back the last commits on a branch.
 The failsafe way is:
 Switch to the branch that holds the bad commits.  Remember the name of the branch.
