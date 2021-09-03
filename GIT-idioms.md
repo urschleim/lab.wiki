@@ -73,3 +73,16 @@ git rebase -i --rebase-merges 154629efec56590cfc89d059244260d2fd8a44ff
 ### Git @ Microsoft
 [How Microsoft Solved Git’s Problem with Large Repositories](https://www.infoq.com/news/2017/02/GVFS/)
 
+# To integrate
+
+```
+git remote add axel ssh://git@git.lumuba.com:7999/axe/foo-general-public-api.git
+git remote add upstream ssh://git@git.lumumba.com:7999/foo/foo-general-public-api.git
+git fetch --all
+git checkout feature-app-application-id
+git push axel
+cmake -S . -DMBIENT_CORE_BUILD_TYPE=Developer -GNinja -B build 
+cmake --build build
+```
+
+
