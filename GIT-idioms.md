@@ -10,8 +10,7 @@ I use [Tortoise Git](https://tortoisegit.org/) on Windows combined with the cons
 ### List the available branches:
 `git branch -r `
 Lists all branches, including the remote ones.
-### Switch to a branch
-`git checkout branch-name`
+### Switch to a branch: `git checkout branch-name`
 Recommended is to do that using Tortoise.  The above command needs some optimisation, telling a story of a detached branch.
 
 ### Configure a proxy
