@@ -1,1 +1,1 @@
-Windows WSLn root for Explorer access: `\\wsl$`
+Windows WSL-root for Explorer access: `\\wsl$`
