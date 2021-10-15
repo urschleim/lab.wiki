@@ -1,0 +1,1 @@
+Windows WSLn root for Explorer access: `\\wsl$`
