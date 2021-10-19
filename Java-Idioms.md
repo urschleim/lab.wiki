@@ -1,5 +1,7 @@
 # Advanced resource management
 
+Pattern is that resources need to be managed explicitly.
+
 ```
     /**
      * @return The raw bytes that were received.  Note that this operation
