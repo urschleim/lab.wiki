@@ -1,3 +1,23 @@
+# Advanced resource management
+
+```
+    /**
+     * @return The raw bytes that were received.  Note that this operation
+     * resets the content.
+     */
+    public byte[] contentRaw()
+    {
+        _outBufferPs.flush();
+
+        try {
+            return _outBuffer.toByteArray();
+        }
+        finally {
+            _outBuffer.reset();
+        }
+    }
+```
+
 # Inline instance creation ([Sample Code](https://github.com/michab66/lab/blob/master/src/main/java/de/michab/lab/FunctionalAnonymousInit.java))
 
 The goal is to construct an object in the source code without polluting the current scope with additional temporary variables.
