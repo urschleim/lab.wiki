@@ -15,7 +15,7 @@
   * More CMake insights.
 
 # Java
-[Virtual Machine Guide](https://docs.oracle.com/en/java/javase/17/vm/index.html)
+* [Virtual Machine Guide](https://docs.oracle.com/en/java/javase/17/vm/index.html)
 
 # ML
 [Google](https://developers.google.com/machine-learning/crash-course)
