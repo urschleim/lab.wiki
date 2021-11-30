@@ -8,3 +8,7 @@ Start WSL by looking up 'Ubuntu' in the search panel.
 
 
 Windows WSL-root for Explorer access: `\\wsl$`
+
+# Change version
+
+https://www.windowspro.de/tipp/linux-installationen-wsl1-nach-wsl2-konvertieren
