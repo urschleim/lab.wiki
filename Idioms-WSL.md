@@ -1,3 +1,9 @@
+# Basic commands
+
+* `wsl --list --verbose`
+
+# UI
+
 Start WSL by looking up 'Ubuntu' in the search panel.
 
 * In WSL: `export DISPLAY=:0`
