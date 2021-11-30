@@ -1,6 +1,11 @@
 # Basic commands
 
 * `wsl --list --verbose`
+* `wsl --terminate Ubuntu...`
+
+
+
+../run/resolvconf/resolv.conf
 
 # UI
 
