@@ -1,3 +1,7 @@
+Build kernel
+
+https://boxofcables.dev/accelerated-kvm-guests-on-wsl-2/
+
 # Basic commands
 
 * `wsl --list --verbose`
