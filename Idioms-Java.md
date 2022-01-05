@@ -22,6 +22,7 @@ Pattern is that resources need to be managed explicitly.
 
 # Inline instance creation ([Sample Code](https://github.com/michab66/lab/blob/master/src/main/java/de/michab/lab/FunctionalAnonymousInit.java))
 
+## First try
 The goal is to construct an object in the source code without polluting the current scope with additional temporary variables.
 
 An example source snippet looks like:
@@ -68,5 +69,33 @@ While we were able to reach the goal we defined, the solution is far from elegan
 
 So this is a bummer.
 
+## Second try
 
+```
+ /**
+     * Initialize and return an object.
+     *
+     *     private static JTextArea ghEditWnd = init(
+            new JTextArea(),
+            n -> {
+                n.setEditable(
+                        false );
+                n.setFont( new Font(
+                        Font.MONOSPACED,
+                        n.getFont().getStyle(),
+                        n.getFont().getSize() ) );
+                return n;
+            } );
+
+     *
+     * @param <T> The object type.
+     * @param t The initial instance.
+     * @param makeit A function that initializes the object.
+     * @return The initialized instance.
+     */
+    public static <T> T init( T t, Function<T, T> makeit )
+    {
+        return makeit.apply( t );
+    }
+```
 
