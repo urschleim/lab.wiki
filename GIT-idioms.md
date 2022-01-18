@@ -79,11 +79,21 @@ git rebase -i --rebase-merges 154629efec56590cfc89d059244260d2fd8a44ff
 
 ```
 git remote add axel ssh://git@git.lumuba.com:7999/axe/foo-general-public-api.git
+
 git remote add upstream ssh://git@git.lumumba.com:7999/foo/foo-general-public-api.git
+
+git pull upstream master
+
+git push origin master
+
 git fetch --all
+
 git checkout feature-app-application-id
+
 git push axel
+
 cmake -S . -DMBIENT_CORE_BUILD_TYPE=Developer -GNinja -B build 
+
 cmake --build build
 ```
 
