@@ -4,9 +4,10 @@ https://www.ibm.com/support/knowledgecenter/SSLTBW_2.4.0/com.ibm.zos.v2r4.cbclx0
 
 # Libraries
 
-## Integer-to-string conversion
+## Number-to-string conversion
 
-Use [std::from_chars](https://en.cppreference.com/w/cpp/utility/from_chars) as a replacement to [std::strtol()](https://en.cppreference.com/w/cpp/string/byte/strtol), [std::stoi()](https://en.cppreference.com/w/cpp/string/basic_string/stol), [std::stof()](https://en.cppreference.com/w/cpp/string/basic_string/stof) etc.  `from_chars` is integrated into the C++ type system[].
+Use [std::from_chars](https://en.cppreference.com/w/cpp/utility/from_chars) as a replacement to [std::strtol()](https://en.cppreference.com/w/cpp/string/byte/strtol), [std::stoi()](https://en.cppreference.com/w/cpp/string/basic_string/stol), [std::stof()](https://en.cppreference.com/w/cpp/string/basic_string/stof) etc.  
+`from_chars` is integrated into the C++ type system[] and supports integer and floating point numbers.
 
 # std::move -- Oh my.
 
