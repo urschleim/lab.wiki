@@ -6,7 +6,7 @@ https://www.ibm.com/support/knowledgecenter/SSLTBW_2.4.0/com.ibm.zos.v2r4.cbclx0
 
 ## Integer-to-string conversion
 
-Use [std::from_chars](https://en.cppreference.com/w/cpp/utility/from_chars) as a replacement to [strtol()](), [strtoi()](), [strtold()]() etc.  `from_chars` is integrated into the C++ type system[].
+Use [std::from_chars](https://en.cppreference.com/w/cpp/utility/from_chars) as a replacement to [strtol()](https://en.cppreference.com/w/cpp/string/byte/strtol), [strtoi()](), [strtold()]() etc.  `from_chars` is integrated into the C++ type system[].
 
 # std::move -- Oh my.
 
