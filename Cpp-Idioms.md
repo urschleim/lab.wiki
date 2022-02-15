@@ -2,6 +2,12 @@
 
 https://www.ibm.com/support/knowledgecenter/SSLTBW_2.4.0/com.ibm.zos.v2r4.cbclx01/template_argument_deduction.htm
 
+# Libraries
+
+## Integer-to-string conversion
+
+Use [std::from_chars](https://en.cppreference.com/w/cpp/utility/from_chars) as a replacement to strtol(), strtoi(), strtold() etc.  `from_chars` is integrated into the C++ type system.
+
 # std::move -- Oh my.
 
 https://developers.redhat.com/blog/2019/04/12/understanding-when-not-to-stdmove-in-c
