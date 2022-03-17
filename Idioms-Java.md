@@ -1,3 +1,7 @@
+# Bug references
+
+* [Shebang classpath](https://bugs.openjdk.java.net/browse/JDK-8242911)
+
 # Advanced resource management
 
 Pattern is that resources need to be managed explicitly.
