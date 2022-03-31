@@ -4,7 +4,6 @@ Windows Subsystem for Linux
 
 https://code.visualstudio.com/docs/remote/wsl
 
-https://boxofcables.dev/accelerated-kvm-guests-on-wsl-2/
 
 # Basic commands
 
