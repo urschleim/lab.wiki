@@ -1,6 +1,8 @@
 Windows Subsystem for Linux
 
-# Build kernel
+# Developing with VScode inside WSL
+
+https://code.visualstudio.com/docs/remote/wsl
 
 https://boxofcables.dev/accelerated-kvm-guests-on-wsl-2/
 
@@ -8,8 +10,6 @@ https://boxofcables.dev/accelerated-kvm-guests-on-wsl-2/
 
 * `wsl --list --verbose`
 * `wsl --terminate Ubuntu...`
-
-
 
 ../run/resolvconf/resolv.conf
 
