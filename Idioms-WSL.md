@@ -1,5 +1,7 @@
 Windows Subsystem for Linux
 
+Ubuntu & WSL: https://wiki.ubuntu.com/WSL
+
 # Developing with VScode inside WSL
 
 https://code.visualstudio.com/docs/remote/wsl
