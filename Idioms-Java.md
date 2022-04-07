@@ -1,3 +1,7 @@
+# Java Foreign Linker and Memory API
+
+* https://blog.termian.dev/posts/java-foreign-linker-api-setsockopt/
+
 # Bug references
 
 * [Shebang classpath](https://bugs.openjdk.java.net/browse/JDK-8242911)
