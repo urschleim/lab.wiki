@@ -39,7 +39,7 @@ xsl:message can be used to terminate stylesheet processing with an exception. Se
 
 ## Concatenate strings with delimiter character
 
-Demonstrates Scheme-like recursive processing using _car_ and _cdr_. Works with XSLT 1.0 and Xalan as offered by the standard JDK.
+Demonstrates Scheme-like recursive processing using _car_ and _cdr_. Works with XSLT 1.0 and Xalan as contained in the standard JDK.
 
 ```
     <xsl:template name="tplConcatImpl">
