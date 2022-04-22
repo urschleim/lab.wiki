@@ -25,7 +25,7 @@ On the host system.
 
 Strategy: Use ssh X11 forwarding.  All other approaches failed.
 
-* In Cygwin install the x-server.
+* In Cygwin [install the x-server](https://x.cygwin.com/docs/ug/setup.html).
 * In Cywin bash: start xwin server: `startxwin -- -listen tcp`
 * In the WSL2 VM install `sshd`.  Follow [this advice](https://www.allerstorfer.at/ssh-server-in-wsl-ubuntu-installieren/).  Note that the final step won't work, just start the server.
 * In Cygwin install ssh and sshask, this recipe does not work with the Microsoft ssh-implementation.
