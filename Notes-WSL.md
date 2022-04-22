@@ -30,7 +30,7 @@ Strategy: Use ssh X11 forwarding.  All other approaches failed.
 * In the WSL2 VM install `sshd`.  Follow [this advice](https://www.allerstorfer.at/ssh-server-in-wsl-ubuntu-installieren/).  Note that the final step won't work, just start the server.
 * In Cygwin install ssh and sshask, this recipe does not work with the Microsoft ssh-implementation.
 * In Cywin bash: `export DISPLAY=:0`
-* In Cywin bash: `ssh -v -Y micbinz@localhost`
+* In Cywin bash: `ssh -v -Y micbinz@localhost`.  See debates and insights [here](https://serverfault.com/questions/273847/what-does-warning-untrusted-x11-forwarding-setup-failed-xauth-key-data-not-ge).
 * Perform the login.
 * In the VM: 'xeyes' => Success.
  
