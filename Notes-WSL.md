@@ -1,13 +1,18 @@
 Windows Subsystem for Linux
 
+Start by entering 'Ubuntu' into the search panel in the task bar.
+
+Windows WSL-root for Explorer access: `\\wsl$`
+
 Ubuntu & WSL: https://wiki.ubuntu.com/WSL
 
 # Developing with VScode inside WSL
 
 https://code.visualstudio.com/docs/remote/wsl
 
-
 # Basic commands
+
+On the host system.
 
 * `wsl --list --verbose`
 * `wsl --terminate Ubuntu...`
@@ -35,9 +40,6 @@ Strategy: Use ssh X11 forwarding.  All other approaches failed.
 * In Cywin bash: start xwin server: `export DISPLAY=:0`
 * In Cywin bash: start xwin server: `xhost +`
 * In WSL: `xeyes` should now work.
-
-
-Windows WSL-root for Explorer access: `\\wsl$`
 
 # Change version
 
