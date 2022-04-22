@@ -59,6 +59,8 @@ search Speedport_W_921V_1_48_000
 generateResolvConf = false
 ```
 
+# SSH server in WSL
+https://www.allerstorfer.at/ssh-server-in-wsl-ubuntu-installieren/
 
 # Yocto specials on WSL2
 
