@@ -41,7 +41,7 @@ Strategy: Use ssh X11 forwarding.  All other approaches failed.
 * In Cywin bash: start xwin server: `xhost +`
 * In WSL: `xeyes` should now work.
 
-# Change version
+# Change version between WSL1 and WSL2
 
 https://www.windowspro.de/tipp/linux-installationen-wsl1-nach-wsl2-konvertieren
 * `wsl --set-default-version 2`
