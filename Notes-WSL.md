@@ -73,8 +73,19 @@ search Speedport_W_921V_1_48_000
 generateResolvConf = false
 ```
 
-# SSH server in WSL
-https://www.allerstorfer.at/ssh-server-in-wsl-ubuntu-installieren/
+# Kernel update
+
+* Download the latest kernel from here: https://www.catalog.update.microsoft.com/Search.aspx?q=wsl
+* Open and extract the update to your desktop
+* Load a command prompt with elevated privileges (Start --> cmd --> Right-click --> Run as Administrator)
+* Run these commands in the command prompt:
+  * `cd C:\Users\your_username\Desktop\`
+  * `wsl --shutdown`
+  * `wsl_update_x64.msi`
+  * `wsl`
+  * `uname -r`
+
+This should update the kernel and show you the latest running version.
 
 # Yocto specials on WSL2
 
