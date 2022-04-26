@@ -76,8 +76,8 @@ generateResolvConf = false
 # Kernel update
 
 * Download the latest kernel from here: https://www.catalog.update.microsoft.com/Search.aspx?q=wsl
-* Open and extract the update to your desktop.  Currently you find .cab-files on the above site.  These can beopened with Explorer and contain an .msi installer.
-* On the resulting make sure that the permissions for using the downloaded file are properly set.  Open the 'Properties'-dialog of the .msi and select 'Allow'.
+* Open and extract the update to your desktop.  Currently you find .cab-files on the above site.  These can be opened with Explorer and contain an .msi installer.
+* On the resulting .msi make sure that the permissions for using the downloaded file are properly set.  Open the 'Properties'-dialog of the .msi and select 'Allow'.
 * Load a command prompt with elevated privileges (Start --> cmd --> Right-click --> Run as Administrator).
 * Run these commands in the command prompt:
   * `cd C:\Users\your_username\Desktop\`
