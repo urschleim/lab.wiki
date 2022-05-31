@@ -195,6 +195,53 @@ int main()
 
     return 0;
 }
+
+auto storeConsent(
+        const std::string& applicationId, const std::string& piiScope, const ConsentState state)
+        -> void override
+    {
+        const auto mainLoop = Glib::MainLoop::create();
+
+        auto storage = createStorage();
+
+        Mbient::Token::Token temporary{m_tokenServiceToken.value()};
+        storage->setSessionToken(temporary);
+
+        std::promise<const Mbient::PersistentStorage::Error> promise;
+        auto future = promise.get_future();
+
+        const auto key = makeKey(applicationId, piiScope);
+        const ConsentData data{state};
+        const auto value = data.serialize();
+
+        storage->open([&mainLoop, &promise, &key, &value, storage](
+                          const Mbient::PersistentStorage::Error& error) {
+            if (error.isError()) {
+                auto message = std::string(s_databaseName) + ":open:" + toString(error.code());
+                promise.set_exception(std::make_exception_ptr(std::runtime_error(message)));
+                mainLoop->quit();
+            } else {
+                storage->setValue(key, value);
+                storage->commit(
+                    [&mainLoop, &promise](const Mbient::PersistentStorage::Error& error) {
+                        promise.set_value(error);
+                        mainLoop->quit();
+                    });
+            }
+        });
+
+        mainLoop->run();
+
+        const auto error = future.get();
+
+        if (!error.isError()) {
+            return;
+        }
+
+        auto errMessage = std::string(s_databaseName) + ":commit:" + toString(error.code());
+        throw BackendError{errMessage};
+    }
+
 ```
 
 # recursive vs iterative template expansion
