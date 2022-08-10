@@ -69,6 +69,17 @@ Otherwise follow the instructions on GitHub on generating and using SSH.
 
 ### Miscellaneous
 #### Modify commit messages
+
+```
+# In repo on the respective branch ...
+# Displays a list of the last 3 commits on the current branch
+$ git rebase -i HEAD~3
+
+Editor opens. Insert 'reword' where applicable.
+
+$ git push --force origin [example-branch]
+```
+
 See [Github docs](https://docs.github.com/en/github/committing-changes-to-your-project/creating-and-editing-commits/changing-a-commit-message).  A special case we had is that we needed to rename rebase messages, see command below:
 git rebase -i --rebase-merges 154629efec56590cfc89d059244260d2fd8a44ff
 
