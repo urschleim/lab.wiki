@@ -154,7 +154,8 @@ Chaining: https://stackoverflow.com/questions/45502322/default-template-speciali
 Belongs to above;  Implement a choice/switch-case system based on template specialization: https://stackoverflow.com/a/45506923/1211781
 
 # Lambda capture, promise
-Actually the code does not use a lambda capture.  This has to be worked into the promise stuff.
+
+Demonstrates the canonical usage of std::promise.
 
 ```
 #include <vector>
@@ -164,84 +165,33 @@ Actually the code does not use a lambda capture.  This has to be worked into the
 #include <iostream>
 #include <chrono>
 
-void donaldian(
-    std::promise<int> accumulate_promise)
+auto cmdListSettings() -> int
 {
-    std::this_thread::sleep_for(std::chrono::seconds(10));
-    accumulate_promise.set_value(313);  // Notify future
-}
+    Application::NotificationGateway notificationGateway;
 
-// Effective Modern C++, Myers, Item 32
-// https://stackoverflow.com/questions/41325897/how-to-pass-stdpromise-into-a-thread-by-stdmove-or-by-stdshared-ptr
+    std::promise<std::vector<Application::Setting>> promise;
 
-#define THREAD 0
+    auto future = promise.get_future();
 
-int main()
-{
-    std::promise<int> donaldian_promise;
-    std::future<int> accumulate_future = donaldian_promise.get_future();
-#if THREAD
-    std::thread work_thread(donaldian,
-        std::move(donaldian_promise));
-#else
-    donaldian(std::move(donaldian_promise));
-#endif
-
-    std::cout << "result=" << accumulate_future.get() << '\n';
-
-#if THREAD
-    work_thread.join();  // wait for thread completion
-#endif
-
-    return 0;
-}
-
-auto storeConsent(
-        const std::string& applicationId, const std::string& piiScope, const ConsentState state)
-        -> void override
-    {
-        const auto mainLoop = Glib::MainLoop::create();
-
-        auto storage = createStorage();
-
-        Mbient::Token::Token temporary{m_tokenServiceToken.value()};
-        storage->setSessionToken(temporary);
-
-        std::promise<const Mbient::PersistentStorage::Error> promise;
-        auto future = promise.get_future();
-
-        const auto key = makeKey(applicationId, piiScope);
-        const ConsentData data{state};
-        const auto value = data.serialize();
-
-        storage->open([&mainLoop, &promise, &key, &value, storage](
-                          const Mbient::PersistentStorage::Error& error) {
-            if (error.isError()) {
-                auto message = std::string(s_databaseName) + ":open:" + toString(error.code());
-                promise.set_exception(std::make_exception_ptr(std::runtime_error(message)));
-                mainLoop->quit();
-            } else {
-                storage->setValue(key, value);
-                storage->commit(
-                    [&mainLoop, &promise](const Mbient::PersistentStorage::Error& error) {
-                        promise.set_value(error);
-                        mainLoop->quit();
-                    });
+    notificationGateway.retrieveSettings( Mbient::Core::SeatIdentifier::Driver, [&promise](std::vector<Application::Setting> values, std::exception_ptr eptr) {
+            if (eptr != nullptr) {
+                promise.set_exception(eptr);
             }
-        });
+            else {
+                promise.set_value(values);
+            } 
+        } );
 
-        mainLoop->run();
+    // Note that exceptions are automatically handled by the cli framework.
+    const auto list = future.get();
 
-        const auto error = future.get();
-
-        if (!error.isError()) {
-            return;
-        }
-
-        auto errMessage = std::string(s_databaseName) + ":commit:" + toString(error.code());
-        throw BackendError{errMessage};
+    for ( const Application::Setting& c : list ) {
+        std::cout << "UUID: " << c.uuid << "\n";
+        std::cout << "Name: " << c.name << std::endl;
     }
 
+    return EXIT_SUCCESS;
+}
 ```
 
 # recursive vs iterative template expansion
