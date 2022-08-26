@@ -175,14 +175,17 @@ auto cmdListSettings() -> int
 
     notificationGateway.retrieveSettings( Mbient::Core::SeatIdentifier::Driver, [&promise](std::vector<Application::Setting> values, std::exception_ptr eptr) {
             if (eptr != nullptr) {
+                // Pass an exception to the caller.
                 promise.set_exception(eptr);
             }
             else {
+                // Return a result to the caller.
                 promise.set_value(values);
             } 
         } );
 
-    // Note that exceptions are automatically handled by the cli framework.
+    // Wait for a result.  If set_exception() was called on the promise
+    // then this exception is thrown here, otherwise the result is returned.
     const auto list = future.get();
 
     for ( const Application::Setting& c : list ) {
