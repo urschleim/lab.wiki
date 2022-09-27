@@ -4,9 +4,24 @@ https://www.ibm.com/support/knowledgecenter/SSLTBW_2.4.0/com.ibm.zos.v2r4.cbclx0
 
 # Libraries
 
+## Do if exists
+```
+    template <typename C, typename E, typename Found, typename NotFound>
+    void ifFound( C container, E element, Found found, NotFound notFound )
+    {
+        const auto i = container.find( element );
+        if ( i != container.end() ) {
+            found( i->second );
+        }
+        else {
+            notFound();
+        }
+    }
+```
+
 ## Number-to-string conversion
 
-Use [std::from_chars](https://en.cppreference.com/w/cpp/utility/from_chars) as a replacement to [std::strtol()](https://en.cppreference.com/w/cpp/string/byte/strtol), [std::stoi()](https://en.cppreference.com/w/cpp/string/basic_string/stol), [std::stof()](https://en.cppreference.com/w/cpp/string/basic_string/stof) etc.  
+Use [std::from_chars](https://en.cppreference.com/w/cpp/utility/from_chars) as a replacement for [std::strtol()](https://en.cppreference.com/w/cpp/string/byte/strtol), [std::stoi()](https://en.cppreference.com/w/cpp/string/basic_string/stol), [std::stof()](https://en.cppreference.com/w/cpp/string/basic_string/stof) etc.  
 
 `from_chars` is integrated into the C++ type system and supports integer and floating point numbers. I is available with C++11.
 
