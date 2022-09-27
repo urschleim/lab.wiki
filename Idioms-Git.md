@@ -25,6 +25,13 @@ git config --global http.proxy localhost:3128
 ### Revert locally
 `git reset --hard`
 
+### Commit without changes
+Used to trigger build systems.
+
+```
+git commit --amend --no-edit 
+git push -f
+```
 ### Deleting commits
 Use if you committed by accident and want to roll back the last commits on a branch.
 
