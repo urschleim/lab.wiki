@@ -4,6 +4,18 @@ https://www.ibm.com/support/knowledgecenter/SSLTBW_2.4.0/com.ibm.zos.v2r4.cbclx0
 
 # Libraries
 
+## Remove if exists
+```
+const auto found = std::find( 
+            container.begin(), container.end(), clientID);
+
+        if (found==container.end()) {
+            return;
+        }
+
+        container.erase(found);
+```
+
 ## Do if exists
 ```
     template <typename C, typename E, typename Found, typename NotFound>
