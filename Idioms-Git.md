@@ -6,6 +6,12 @@ I use [Tortoise Git](https://tortoisegit.org/) on Windows combined with the cons
 
 ## Simple things
 
+### Rebase branch from master
+
+On branch.
+
+`git rebase origin`
+
 ### List the available branches:
 `git branch -r `
 Lists all branches, including the remote ones.
