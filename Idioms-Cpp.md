@@ -4,6 +4,23 @@ https://www.ibm.com/support/knowledgecenter/SSLTBW_2.4.0/com.ibm.zos.v2r4.cbclx0
 
 # Libraries
 
+## Check if exists, return content or default
+```
+// Takes a container, checks if key is contained.  If it is,
+// returns the contained element.  If not returns other.   
+template <typename T, typename K, typename V>
+auto contains( T container, K key, V other ) -> auto {
+    using RT = typename T::mapped_type;
+    RT result = other;
+
+    if ( container.find( key ) != container.end() )
+        result = container.at( key );
+
+    return result;
+}
+```
+
+
 ## Remove if exists
 ```
 const auto found = std::find( 
