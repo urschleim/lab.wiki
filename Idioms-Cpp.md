@@ -8,7 +8,7 @@ https://www.ibm.com/support/knowledgecenter/SSLTBW_2.4.0/com.ibm.zos.v2r4.cbclx0
 
 ```using mf::Literals::operator""_MiB;```
 or, in general:
-```using <literal_namespace>::operator""<literal_name>;```
+[```using <literal_namespace>::operator""<literal_name>;```](https://stackoverflow.com/questions/49054477/how-to-refer-to-user-defined-literal-operator-inside-a-namespace)
 
 # Libraries
 
