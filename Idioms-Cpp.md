@@ -7,6 +7,8 @@ https://www.ibm.com/support/knowledgecenter/SSLTBW_2.4.0/com.ibm.zos.v2r4.cbclx0
 ## Pick a single literal from a namespace
 
 ```using mf::Literals::operator""_MiB;```
+or, in general:
+```using <literal_namespace>::operator""<literal_name>;```
 
 # Libraries
 
