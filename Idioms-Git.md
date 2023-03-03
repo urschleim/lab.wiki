@@ -38,6 +38,9 @@ git config --global
 git config --global http.proxy localhost:3128
 
 ### Revert locally
+
+Revert all local, but not yet committed, changes.
+
 `git reset --hard`
 
 Delete the previous commit in local repository:
