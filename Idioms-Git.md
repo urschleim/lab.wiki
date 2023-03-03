@@ -18,8 +18,8 @@ On branch.
 git checkout dunfell
 git fetch upstream
 git rebase upstream/dunfell
-git push -f```
-
+git push -f
+```
 
 ### List the available branches:
 `git branch -r `
