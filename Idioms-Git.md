@@ -15,9 +15,9 @@ On branch.
 `git rebase origin`
 
 ```
-git checkout dunfell
+git checkout branch-name
 git fetch upstream
-git rebase upstream/dunfell
+git rebase upstream/branch-name
 git push -f
 ```
 
