@@ -40,6 +40,10 @@ git config --global http.proxy localhost:3128
 ### Revert locally
 `git reset --hard`
 
+Delete the previous commit in local repository:
+```
+git reset HEAD^
+```
 ### Commit without changes
 Used to trigger build systems.
 
