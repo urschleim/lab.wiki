@@ -8,9 +8,18 @@ I use [Tortoise Git](https://tortoisegit.org/) on Windows combined with the cons
 
 ### Rebase branch from master
 
+Goal:  Master has evolved since the branch was created and the chnages should be available on the branch.
+
 On branch.
 
 `git rebase origin`
+
+```
+git checkout dunfell
+git fetch upstream
+git rebase upstream/dunfell
+git push -f```
+
 
 ### List the available branches:
 `git branch -r `
