@@ -8,7 +8,7 @@ I use [Tortoise Git](https://tortoisegit.org/) on Windows combined with the cons
 
 ### Rebase branch from master
 
-Goal:  Master has evolved since the branch was created and the chnages should be available on the branch.
+Goal:  Master has evolved since the branch was created and the changes should be available on the branch.
 
 On branch.
 
