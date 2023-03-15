@@ -16,3 +16,4 @@ http://ftp.funet.fi/pub/amiga/fish/501-600/ff530/Dme.lha
 ## tbi
 
 * https://sites.google.com/site/mrbsnerdheaven
+* [Academic writing](https://www.master-bachelor-korrektur.de/seitenzahlen.php)
