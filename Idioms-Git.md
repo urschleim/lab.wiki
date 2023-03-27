@@ -4,6 +4,12 @@ This is a collection of GIT stuff that is needed over and over again.
 
 I use [Tortoise Git](https://tortoisegit.org/) on Windows combined with the console, on all other platforms only the console.  On Windows make sure that the git.exe you use on the console is the same as the git.exe used by Tortoise. Bad things happen otherwise.
 
+## Help
+
+### [committed but not pushed on wrong branch](https://stackoverflow.com/questions/2941517/how-to-fix-committing-to-the-wrong-git-branch)
+```
+
+```
 ## Simple things
 
 ### Rebase branch from master
