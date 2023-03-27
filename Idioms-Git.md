@@ -9,9 +9,9 @@ I use [Tortoise Git](https://tortoisegit.org/) on Windows combined with the cons
 ### [committed but not pushed on wrong branch](https://stackoverflow.com/questions/2941517/how-to-fix-committing-to-the-wrong-git-branch)
 ```
 git stash                       # skip if all changes are committed
-git branch my_feature
-git reset --hard origin/master
-git checkout my_feature
+git branch my_feature.          # create a branch with the committed state.
+git reset --hard origin/master. # Reset the committed branch to the version from origin.
+git checkout my_feature         # Switch to the branch with the committed files.
 git stash pop                   # skip if all changes were committed
 ```
 ## Simple things
