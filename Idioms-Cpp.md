@@ -319,3 +319,10 @@ inline constexpr std::array magic_integers {
     121,
     1103 };
 ```
+
+# Using unique pointer with legacy C code.
+
+```
+json_object *rootJsonObject = json_tokener_parse( jsonString );
+std::unique_ptr<json_object, decltype( &json_object_put )> uPtrRoot( rootJsonObject, &json_object_put );
+```
