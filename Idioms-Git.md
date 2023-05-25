@@ -2,7 +2,18 @@
 This is a collection of GIT stuff that is needed over and over again.
 ## Setup
 
-I use [Tortoise Git](https://tortoisegit.org/) on Windows combined with the console, on all other platforms only the console.  On Windows make sure that the git.exe you use on the console is the same as the git.exe used by Tortoise. Bad things happen otherwise.
+Use [Tortoise Git](https://tortoisegit.org/) on Windows combined with the console, on all other platforms only the console.  On Windows make sure that the git.exe you use on the console is the same as the git.exe used by Tortoise. Bad things happen otherwise.
+
+### Uername and Email
+
+```
+# Set username ...
+git config --global user.name "My Name"
+## ... and check username. 
+#git config --global user.name
+# Set email
+git config --global user.email "myemail@example.com"
+```
 
 ## Help
 
