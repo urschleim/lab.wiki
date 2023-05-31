@@ -37,8 +37,8 @@ On branch.
 
 ```
 git checkout branch-name
-git fetch upstream
-git rebase upstream/branch-name
+git fetch upstream # if upstream is defined, this is used in a cloned repository. Otherwise use origin.
+git rebase upstream/branch-name # See above.
 git push -f
 ```
 
