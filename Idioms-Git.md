@@ -96,6 +96,10 @@ Pin head (on the current branch) to a concrete revision hash:
 Then push to the repository preventing 'repo contains work newer':    
 `git push --force`
 
+### Add upstream
+
+`git remote add upstream ssh://git@git.lumumba.com:1103/lumumba/project.git`
+
 ### Merging a whole GIT repository into another w/o losing history
 [Merging two GIT repositories](https://saintgimp.org/2013/01/22/merging-two-git-repositories-into-one-repository-without-losing-file-history/) is a cool description.   Simplified:
 
