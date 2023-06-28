@@ -4,6 +4,10 @@ https://www.ibm.com/support/knowledgecenter/SSLTBW_2.4.0/com.ibm.zos.v2r4.cbclx0
 
 [HowTo std::optional](https://devblogs.microsoft.com/cppblog/stdoptional-how-when-and-why/)
 
+# Templates
+
+[Tricks](https://www.foonathan.net/2020/10/tricks-default-template-argument/)
+
 # Idioms
 
 ## Pick a single literal from a namespace
