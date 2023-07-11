@@ -1,3 +1,6 @@
+# References
+* [C++ Core Guidelines](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#main)
+
 [Dispatch on function return value](https://github.com/abseil/abseil-cpp/blob/master/absl/strings/str_split.h)
 
 https://www.ibm.com/support/knowledgecenter/SSLTBW_2.4.0/com.ibm.zos.v2r4.cbclx01/template_argument_deduction.htm
