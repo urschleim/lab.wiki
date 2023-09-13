@@ -332,7 +332,7 @@ inline constexpr std::array magic_integers {
 
 # Using `unique_ptr` with legacy C code
 
-The code below uses [json-c](https://json-c.github.io/json-c/json-c-0.10/doc/html/files.html). The `json_opject_put()`-operation below represents the release operation for the `rootJsonObject`.
+The code below uses [json-c](https://json-c.github.io/json-c/json-c-0.10/doc/html/files.html). The `json_object_put()`-operation below represents the release operation for the `rootJsonObject`.
 ```
 json_object *rootJsonObject = json_tokener_parse( jsonString );
 std::unique_ptr<json_object, decltype( &json_object_put )> uPtrRoot( rootJsonObject, &json_object_put );
