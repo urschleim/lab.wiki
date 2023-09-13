@@ -41,6 +41,7 @@ git fetch upstream # if upstream is defined, this is used in a cloned repository
 git rebase upstream/branch-name # See above.
 git push -f
 ```
+
 Alternative is to pull/rebase in a single step:
 
 ```
