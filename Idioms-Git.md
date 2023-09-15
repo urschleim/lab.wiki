@@ -1,5 +1,6 @@
 
-This is a collection of GIT stuff that is needed over and over again.
+A collection of GIT stuff that is needed over and over again.
+
 ## Setup
 
 Use [Tortoise Git](https://tortoisegit.org/) on Windows combined with the console, on all other platforms only the console.  On Windows make sure that the git.exe you use on the console is the same as the git.exe used by Tortoise. Bad things happen otherwise.
