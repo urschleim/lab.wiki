@@ -81,8 +81,20 @@ Used to trigger build systems.
 git commit --amend --no-edit 
 git push -f
 ```
-### Deleting commits
+### Deleting/Restructuring commits
+
 Use if you committed by accident and want to roll back the last commits on a branch.
+
+#### Use soft reset
+
+* Use `git log` to display the list of commits.  This list includes for every commit the git hash.
+* Look for the last valid commit.
+* Use `git reset --soft 9a2d33cabed1eadac7cc6a076e955489aad2ec1b` to roll back to this last valid commit.
+* After the above command you are placed on the selected commit.  Your modifications since then are shown as modified files by `git status`.
+* Add or remove the modified files at will and perform a `git commit` when done.
+* Finally `git push -f`.
+
+#### Not recommended
 
 The failsafe way is:
 
