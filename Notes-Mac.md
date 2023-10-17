@@ -3,4 +3,4 @@
 
 * [Programmer's keyboard layout](https://github.com/skrysmanski/windows-pc-keyboard-layout-mac)
 
-* Keyboard remap tool [Karabiner](https://karabiner-elements.pqrs.org/) 
+* Keyboard remap tool [Karabiner](https://karabiner-elements.pqrs.org/)
