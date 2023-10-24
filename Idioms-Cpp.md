@@ -9,8 +9,8 @@ https://www.ibm.com/support/knowledgecenter/SSLTBW_2.4.0/com.ibm.zos.v2r4.cbclx0
 
 # Templates
 
-[Auto template arguments](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0127r1.html)]
-[Tricks](https://www.foonathan.net/2020/10/tricks-default-template-argument/)
+* [Auto template arguments](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0127r1.html)]
+* [Tricks](https://www.foonathan.net/2020/10/tricks-default-template-argument/)
 
 # Idioms
 
