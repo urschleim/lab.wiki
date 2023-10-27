@@ -1,9 +1,18 @@
+
+# Terms
+
+## Feature
+
 # Programming
 
 ## Think
 
-As a first step fully understand the problem at hand.  Gather necessary information and create a first model of the implementation.
-Do take into account the neccessary tools for the implementation that your programming environment offers.
+As a first step fully understand the problem at hand.
+Gather necessary information and create a first model of the implementation.
+Take into account the neccessary tools for the implementation that your programming environment offers.
+Think already about the testing strategy of the new feature.
+
+As a general measure 
 
 ## Implement
 ## Relaxation
