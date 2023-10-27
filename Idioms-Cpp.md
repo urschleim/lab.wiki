@@ -7,6 +7,10 @@ https://www.ibm.com/support/knowledgecenter/SSLTBW_2.4.0/com.ibm.zos.v2r4.cbclx0
 
 [HowTo std::optional](https://devblogs.microsoft.com/cppblog/stdoptional-how-when-and-why/)
 
+# Concepts
+
+[std::map iteration options](https://favtutor.com/blogs/iterate-through-map-cpp)
+
 # Templates
 
 * [Auto template arguments](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0127r1.html)
