@@ -7,12 +7,13 @@
 
 ## Think
 
-As a first step fully understand the problem at hand.
+Understand the problem at hand and create a mental model for the technical solution.
 Gather necessary information and create a first model of the implementation.
 Take into account the neccessary tools for the implementation that your programming environment offers.
-Think already about the testing strategy of the new feature.
+Think about the testing strategy of the new feature.
 
-As a general measure 
+
+Good programmers invest most of the time into the mental design of the implementation strategy. 
 
 ## Implement
 ## Relaxation
