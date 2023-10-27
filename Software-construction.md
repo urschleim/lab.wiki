@@ -1,6 +1,10 @@
 # Programming
 
 ## Think
+
+As a first step fully understand the problem at hand.  Gather necessary information and create a first model of the implementation.
+Do take into account the neccessary tools for the implementation that your programming environment offers.
+
 ## Implement
 ## Relaxation
 ## Iterate
