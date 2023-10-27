@@ -2,7 +2,7 @@
 
 ## Think
 ## Implement
-## Perform relaxation
+## Relaxation
 ## Iterate
 
 # Programming Style
