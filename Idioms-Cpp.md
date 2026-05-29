@@ -25,7 +25,8 @@ consumer_([this, thunk = std::move(to_execute)]() mutable {
     self_ = this;
     struct Guard { ~Guard() { self_ = nullptr; } } guard;
     thunk();
-});```
+});
+```
 
 ## Pick a single literal from a namespace
 
